@@ -32,3 +32,13 @@ sudo apt-get install phonon-backend-vlc
 sudo apt-get install doxygen
 sudo apt-get install python
 sudo apt-get install mpi-default-dev openmpi-bin openmpi-common   
+
+**Step 4: Compile and Install PCL**
+
+Change to pcl source directory
+
+cd pcl 
+mkdir release 
+cd release 
+cmake -DCMAKE_BUILD_TYPE=None -DBUILD_GPU=ON -DBUILD_apps=ON -DBUILD_examples=ON .. 
+make 
