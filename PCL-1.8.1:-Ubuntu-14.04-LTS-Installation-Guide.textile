@@ -42,3 +42,7 @@ mkdir release
 cd release 
 cmake -DCMAKE_BUILD_TYPE=None -DBUILD_GPU=ON -DBUILD_apps=ON -DBUILD_examples=ON .. 
 make 
+
+
+Install PCL 1.8
+sudo make install 
