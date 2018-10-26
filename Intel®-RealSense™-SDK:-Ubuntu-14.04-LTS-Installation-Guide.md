@@ -4,6 +4,9 @@ Note: Due to the USB 3.0 translation layer between native hardware and virtual m
 
 **Important**: Running RealSense Depth Cameras on Linux requires patching and inserting modified kernel drivers. Some OEM/Vendors choose to lock the kernel for modifications. Unlocking this capability may requires to modify BIOS settings
 
+    uname -r
+
+
 **Make Ubuntu Up-to-date:**
 
 Update Ubuntu distribution, including getting the latest stable kernel: 
