@@ -30,3 +30,18 @@ glfw3 is not available in apt-get on Ubuntu 14.04. Download the files from "legc
  Use included installer script:
 
     ./scripts/install_glfw3.sh
+
+**Download/Clone librealsense github repository:**
+1. Navigate to librealsense root directory to run the following scripts.
+Unplug any connected Intel RealSense camera.
+
+**Prepare Linux Backend and the Dev. Environment:**
+
+    Navigate to librealsense root directory to run the following scripts.
+    Unplug any connected Intel RealSense camera.
+
+
+Install the core packages required to build librealsense binaries and the affected kernel modules:
+
+     sudo apt-get install git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
+
