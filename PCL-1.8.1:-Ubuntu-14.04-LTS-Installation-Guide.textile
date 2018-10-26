@@ -3,8 +3,9 @@ The following steps require the use of a terminal on Ubuntu 14.04 LTS
 
 **Step 1: Install git**
 
- sudo apt-get update  
- sudo apt-get install git 
+    sudo apt-get update 
+ 
+sudo apt-get install git 
 
 **Step 2: Install PCL**
 
