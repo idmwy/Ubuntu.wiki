@@ -77,6 +77,12 @@ You can check the gcc version by typing: gcc -v If everything went fine you shou
 
 **Install Opencv3.1**
 
-     git clone https://github.com/Itseez/opencv_contrib.git
+      git clone https://github.com/Itseez/opencv.git
+      cd opencv
+      git checkout 3.1.0
+
+      git clone https://github.com/Itseez/opencv_contrib.git
+      cd opencv_contrib
+      git checkout 3.1.0
 
 Navigate to librealsense root directory and run _mkdir build && cd build_
