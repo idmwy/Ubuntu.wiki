@@ -6,9 +6,18 @@ Note: Due to the USB 3.0 translation layer between native hardware and virtual m
 
     uname -r
 
+You may get the kernel version: 4.4.0-138-generic (for example)
 
 **Make Ubuntu Up-to-date:**
 
 Update Ubuntu distribution, including getting the latest stable kernel: 
 
     sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade 
+
+It is recommended to upgrade the distribution with:
+
+    sudo apt-get install --install-recommends linux-generic-lts-xenial xserver-xorg-core-lts-xenial xserver-xorg-lts-xenial xserver-xorg-video-all-lts-xenial xserver-xorg-input-all-lts-xenial libwayland-egl1-mesa-lts-xenial
+
+Update OS Boot and reboot to enforce the correct kernel selection with
+
+    sudo update-grub && sudo reboot
