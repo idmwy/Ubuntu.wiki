@@ -6,5 +6,6 @@ Note: Due to the USB 3.0 translation layer between native hardware and virtual m
 
 **Make Ubuntu Up-to-date:**
 
-    Update Ubuntu distribution, including getting the latest stable kernel: 
-sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade 
+Update Ubuntu distribution, including getting the latest stable kernel: 
+
+    sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade 
