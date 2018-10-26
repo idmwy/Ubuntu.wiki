@@ -21,3 +21,11 @@ It is recommended to upgrade the distribution with:
 Update OS Boot and reboot to enforce the correct kernel selection with
 
     sudo update-grub && sudo reboot
+
+Install libusb-1.0 and pkg-config via apt-get
+
+    sudo apt-get install libusb-1.0-0-dev pkg-config
+
+glfw3 is not available in apt-get on Ubuntu 14.04. Use included installer script:
+
+    scripts/install_glfw3.sh
