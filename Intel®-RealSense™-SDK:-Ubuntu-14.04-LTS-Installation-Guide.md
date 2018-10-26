@@ -55,6 +55,14 @@ Install Intel Realsense permission scripts located in librealsense source direct
       sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
       sudo udevadm control --reload-rules && udevadm trigger
 
+Build and apply patched kernel modules for:
+
+* Ubuntu 14/16/18 with LTS kernel script will download, patch and build realsense-affected kernel modules (drivers).
+Then it will attempt to insert the patched module instead of the active one. If failed the original uvc modules will be restored.
+
+      ./scripts/patch-realsense-ubuntu-lts.sh
+
+
 **Building librealsense2 SDK**
 
 On Ubuntu 14.04, update your build toolchain to gcc-5:
