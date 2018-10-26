@@ -49,3 +49,7 @@ Install Intel Realsense permission scripts located in librealsense source direct
 
       sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
       sudo udevadm control --reload-rules && udevadm trigger
+
+Install Intel Realsense permission scripts located in librealsense source directory:
+     sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
+     sudo udevadm control --reload-rules && udevadm trigger
