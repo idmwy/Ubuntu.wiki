@@ -26,6 +26,7 @@ Install libusb-1.0 and pkg-config via apt-get
 
     sudo apt-get install libusb-1.0-0-dev pkg-config
 
-glfw3 is not available in apt-get on Ubuntu 14.04. Use included installer script:
+glfw3 is not available in apt-get on Ubuntu 14.04. Download the files from "legcy" branches,(https://github.com/IntelRealSense/librealsense.git) unzip and go to the folder '~/Downloads/librealsense-legacy/'
+ Use included installer script:
 
-    scripts/install_glfw3.sh
+    ./scripts/install_glfw3.sh
