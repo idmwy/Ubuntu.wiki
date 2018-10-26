@@ -37,11 +37,16 @@ Unplug any connected Intel RealSense camera.
 
 **Prepare Linux Backend and the Dev. Environment:**
 
-    Navigate to librealsense root directory to run the following scripts.
-    Unplug any connected Intel RealSense camera.
+ 1. Navigate to librealsense root directory to run the following scripts.
+ 
+Unplug any connected Intel RealSense camera.
 
 
-Install the core packages required to build librealsense binaries and the affected kernel modules:
+2. Install the core packages required to build librealsense binaries and the affected kernel modules:
 
      sudo apt-get install git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
 
+3. Install Intel Realsense permission scripts located in librealsense source directory:
+
+     sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
+     sudo udevadm control --reload-rules && udevadm trigger
