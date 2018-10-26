@@ -75,4 +75,8 @@ On Ubuntu 14.04, update your build toolchain to gcc-5:
 
 You can check the gcc version by typing: gcc -v If everything went fine you should see gcc 5.0.0.
 
+**Install Opencv3.1**
+
+     git clone https://github.com/Itseez/opencv_contrib.git
+
 Navigate to librealsense root directory and run _mkdir build && cd build_
