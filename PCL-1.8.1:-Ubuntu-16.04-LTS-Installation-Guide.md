@@ -58,8 +58,14 @@ Install PCL 1.8
      sudo make install
 
 
-### Testing
-pcl_test.cpp:
+### VALIDATION
+
+Create a new folder inside pcl release folder:
+
+     mkdir pcl_test
+     cd pcl_test
+
+Create a pcl_test.cpp file:
 
 
     #include <iostream>
@@ -111,7 +117,7 @@ pcl_test.cpp:
     }
 
 
-CMakeLists.txt:
+Create a CMakeLists.txt file:
 
 
      cmake_minimum_required(VERSION 2.6)
@@ -129,18 +135,15 @@ CMakeLists.txt:
  
      install(TARGETS pcl_test RUNTIME DESTINATION bin)
 
-
-Create a new folder inside pcl release folder:
-
-     mkdir pcl_test
-     cd pcl_test
-
-Put the pcl_test.cpp and CMakeLists.txt files into pcl_test folder:
+Compile:
      
      mkdir  build
      cd build
      cmake ..
      make
+
+Test: 
+
      ./pcl_test
 
 You will see a 3d model.      
