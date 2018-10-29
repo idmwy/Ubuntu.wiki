@@ -107,4 +107,5 @@ pcl_test.cpp:
        viewer.showCloud(point_cloud_ptr);
        while (!viewer.wasStopped()){ };
        return 0;
-   }
+   
+    }
