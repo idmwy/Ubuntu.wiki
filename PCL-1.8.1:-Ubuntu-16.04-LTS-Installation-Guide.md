@@ -130,3 +130,17 @@ CMakeLists.txt:
      install(TARGETS pcl_test RUNTIME DESTINATION bin)
 
 
+Create a new folder inside pcl release folder:
+
+     mkdir pcl_test
+     cd pcl_test
+
+Put the pcl_test.cpp and CMakeLists.txt files into pcl_test folder:
+     
+     mkdir  build
+     cd build
+     cmake ..
+     make
+     ./pcl_test
+
+      
