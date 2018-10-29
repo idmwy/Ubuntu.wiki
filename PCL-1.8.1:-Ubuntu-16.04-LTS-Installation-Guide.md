@@ -143,4 +143,4 @@ Put the pcl_test.cpp and CMakeLists.txt files into pcl_test folder:
      make
      ./pcl_test
 
-      
+You will see a 3d model.      
