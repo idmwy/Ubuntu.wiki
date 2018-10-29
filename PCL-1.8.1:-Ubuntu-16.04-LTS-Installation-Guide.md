@@ -62,16 +62,17 @@ Install PCL 1.8
 pcl_test.cpp:
 
 
-#include <iostream>
-#include <pcl/common/common_headers.h>
-#include <pcl/io/pcd_io.h>
-#include <pcl/visualization/pcl_visualizer.h>
-#include <pcl/visualization/cloud_viewer.h>
-#include <pcl/console/parse.h>
+    #include <iostream>
+    #include <pcl/common/common_headers.h>
+    #include <pcl/io/pcd_io.h>
+    #include <pcl/visualization/pcl_visualizer.h>
+    #include <pcl/visualization/cloud_viewer.h>
+    #include <pcl/console/parse.h>
  
  
-int main(int argc, char **argv) {
-    std::cout << "Test PCL !!!" << std::endl;
+    int main(int argc, char **argv) 
+    {
+       std::cout << "Test PCL !!!" << std::endl;
     
     pcl::PointCloud<pcl::PointXYZRGB>::Ptr point_cloud_ptr (new pcl::PointCloud<pcl::PointXYZRGB>);
     uint8_t r(255), g(15), b(15);
