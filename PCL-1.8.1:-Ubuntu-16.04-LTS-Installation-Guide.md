@@ -10,14 +10,17 @@ We currently support all Ubuntu via PPA. The installation instructions are:
 However, I got some errors. I'd like to try build it by myself, continue.
 
 **Setup Prerequisites**
+
 Install git
 
      sudo apt-get update 
      sudo apt-get install git
 
 Step 2: Install PCL
-    git clone https://github.com/PointCloudLibrary/pcl.git pcl-trunk 
-ln -s pcl-trunk pcl
+   
+     git clone https://github.com/PointCloudLibrary/pcl.git pcl-trunk 
+     ln -s pcl-trunk pcl
+
 To prepare the software development on Ubuntu we need setup some prerequisite tools:
 
      sudo apt-get update
