@@ -38,6 +38,7 @@ To prepare the software development on Ubuntu we need setup some prerequisite to
      sudo apt-get install freeglut3-dev pkg-config
      sudo apt-get install libxmu-dev libxi-dev 
      sudo apt-get install qt-sdk openjdk-8-jdk openjdk-8-jre
+     sudo apt-get install mono-complete
 
 
  **Compile and Install PCL**
