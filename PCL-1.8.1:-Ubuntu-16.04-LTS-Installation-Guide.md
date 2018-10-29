@@ -50,3 +50,8 @@ Change to pcl source directory
      cmake -DCMAKE_BUILD_TYPE=None -DCMAKE_INSTALL_PREFIX=/usr \
            -DBUILD_GPU=ON -DBUILD_apps=ON -DBUILD_examples=ON \
            -DCMAKE_INSTALL_PREFIX=/usr ..
+     make -j2
+
+Install PCL 1.8
+
+     sudo make install
