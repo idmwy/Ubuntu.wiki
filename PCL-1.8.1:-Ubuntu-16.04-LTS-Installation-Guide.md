@@ -11,14 +11,15 @@ However, I got some errors. I'd like to try build it by myself, continue.
 
 **Setup Prerequisites**
 
-Install git
+_Install git_
 
      sudo apt-get update 
      sudo apt-get install git
 
-Step 2: Install PCL
+_Install PCL_
   
 Point Cloud Library is obtained by: 
+
      git clone https://github.com/PointCloudLibrary/pcl.git pcl-trunk 
      ln -s pcl-trunk pcl
 
