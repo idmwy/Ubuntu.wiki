@@ -93,3 +93,6 @@ You can check the gcc version by typing: gcc -v If everything went fine you shou
      sudo make install
 
 Navigate to librealsense root directory and run _mkdir build && cd build_
+
+
+(Note: this is unfinish)
