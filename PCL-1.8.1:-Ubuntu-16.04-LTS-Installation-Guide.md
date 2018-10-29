@@ -17,7 +17,8 @@ Install git
      sudo apt-get install git
 
 Step 2: Install PCL
-   
+  
+Point Cloud Library is obtained by: 
      git clone https://github.com/PointCloudLibrary/pcl.git pcl-trunk 
      ln -s pcl-trunk pcl
 
@@ -36,3 +37,15 @@ To prepare the software development on Ubuntu we need setup some prerequisite to
      sudo apt-get install freeglut3-dev pkg-config
      sudo apt-get install libxmu-dev libxi-dev 
      sudo apt-get install qt-sdk openjdk-8-jdk openjdk-8-jre
+
+
+ **Compile and Install PCL**
+
+Change to pcl source directory
+
+     cd pcl 
+     mkdir release 
+     cd release 
+     cmake -DCMAKE_BUILD_TYPE=None -DCMAKE_INSTALL_PREFIX=/usr \
+           -DBUILD_GPU=ON -DBUILD_apps=ON -DBUILD_examples=ON \
+           -DCMAKE_INSTALL_PREFIX=/usr ..
