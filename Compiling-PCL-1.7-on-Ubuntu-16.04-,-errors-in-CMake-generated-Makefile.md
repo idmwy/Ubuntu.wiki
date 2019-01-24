@@ -21,3 +21,7 @@ But I still got the error:
      make[1]: *** [CMakeFiles/pcl_test.dir/all] Error 2
      Makefile:129: recipe for target 'all' failed
      make: *** [all] Error 2
+
+Add the following line to your CMakeLists.txt file:
+
+     list(REMOVE_ITEM PCL_LIBRARIES "vtkproj4")
