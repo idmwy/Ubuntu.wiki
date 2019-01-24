@@ -15,7 +15,8 @@ However, I got some errors.
      E: Unable to locate package libpcl-all
 
 I try the following command, and it works: 
-   sudo apt install libpcl-dev
+
+     sudo apt install libpcl-dev
 
 Another way is build it by yourself, continue.
 
