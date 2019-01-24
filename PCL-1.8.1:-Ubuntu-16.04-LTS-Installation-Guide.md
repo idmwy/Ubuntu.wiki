@@ -8,13 +8,13 @@ We currently support all Ubuntu via PPA. The installation instructions are:
      sudo apt-get install libpcl-all
 
 However, I got some errors. 
-     Reading package lists... Done
-     Building dependency tree       
-     Reading state information... Done
-     E: Unable to locate package libpcl-all
+   Reading package lists... Done
+   Building dependency tree       
+   Reading state information... Done
+   E: Unable to locate package libpcl-all
 
 I try the following command, and it works: 
-     sudo apt install libpcl-dev
+   sudo apt install libpcl-dev
 
 Another way is build it by yourself, continue.
 
