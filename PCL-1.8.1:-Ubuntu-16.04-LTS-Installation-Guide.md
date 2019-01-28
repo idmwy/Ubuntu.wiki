@@ -63,6 +63,12 @@ Change to pcl source directory
            -DBUILD_GPU=ON -DBUILD_apps=ON -DBUILD_examples=ON \
            -DCMAKE_INSTALL_PREFIX=/usr ..
      make 
+     
+or 
+
+      make -j 2
+this means you want 2 parallel jobs from make.
+
 
 Install PCL 1.8
 
