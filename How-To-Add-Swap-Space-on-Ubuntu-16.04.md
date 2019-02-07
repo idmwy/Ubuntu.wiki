@@ -7,3 +7,8 @@ check if your Ubuntu installation already has swap enabled by typing:
       sudo swapon --show
 
 
+If the output is empty, it means that your system does not have swap space enabled.
+
+Otherwise if you get something like below, you already have swap enabled on your machine.
+
+   
