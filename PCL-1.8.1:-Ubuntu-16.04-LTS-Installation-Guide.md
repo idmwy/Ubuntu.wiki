@@ -164,3 +164,12 @@ Test:
      ./pcl_test
 
 You will see a 3d model.      
+
+
+---------------------------------------------------------------
+if install PCL 1.9, then the VTK library need to be > 6.2
+
+       sudo apt-get install libvtk6.2 libvtk6-dev
+
+
+The result is just testing.
