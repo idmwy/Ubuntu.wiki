@@ -8,4 +8,4 @@ The solution is editing the **CMakeLists.txt** file , add the **pthread** librar
        target_link_libraries(ExcutableFileName ${Existed_LIBRARY})
  to 
   
-       target_link_libraries(ExcutableFileName ${Existed_LIBRARY} **pthread**)
+       target_link_libraries(ExcutableFileName ${Existed_LIBRARY} pthread)
