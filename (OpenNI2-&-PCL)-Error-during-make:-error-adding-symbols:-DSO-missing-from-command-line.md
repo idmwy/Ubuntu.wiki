@@ -5,6 +5,7 @@ _//lib/x86_64-linux-gnu/libpthread.so.0: error adding symbols: DSO missing from 
 
 The solution is editing the **CMakeLists.txt** file , add the **pthread** library into the target_link_libraries
 
-target_link_libraries(ExcutableFileName ${Existed_LIBRARY})
-    -->
-target_link_libraries(ExcutableFileName ${Existed_LIBRARY} **pthread**)
+       target_link_libraries(ExcutableFileName ${Existed_LIBRARY})
+ to 
+  
+       target_link_libraries(ExcutableFileName ${Existed_LIBRARY} **pthread**)
