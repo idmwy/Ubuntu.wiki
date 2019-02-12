@@ -3,7 +3,8 @@ I was trying to compile some code on different platforms (Windows, Virtual Machi
 _/usr/bin/ld: CMakeFiles/openni_grabber.dir/openni_grabber.cpp.o: undefined reference to symbol 'pthread_mutex_trylock@@GLIBC_2.2.5'_
 _//lib/x86_64-linux-gnu/libpthread.so.0: error adding symbols: DSO missing from command line_
 
-The solution needs to edit the **CMakeLists.txt** file , add the **pthread** library into the target_link_libraries
+The solution needs to edit the **CMakeLists.txt** file , add the **pthread** library into the target_link_libraries.
+Change
 
        target_link_libraries(ExcutableFileName ${Existed_LIBRARY})
  to 
