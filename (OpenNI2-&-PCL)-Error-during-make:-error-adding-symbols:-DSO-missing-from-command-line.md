@@ -1,4 +1,4 @@
-When I am getting the following errors after running make, I got the following error:
+When I was getting the following errors after running make, I got the following error:
 
 _/usr/bin/ld: CMakeFiles/openni_grabber.dir/openni_grabber.cpp.o: undefined reference to symbol 'pthread_mutex_trylock@@GLIBC_2.2.5'_
 _//lib/x86_64-linux-gnu/libpthread.so.0: error adding symbols: DSO missing from command line_
