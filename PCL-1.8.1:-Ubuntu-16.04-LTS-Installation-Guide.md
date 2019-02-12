@@ -43,7 +43,10 @@ or
 
      unzip pcl-pcl-1.8.1.zip
 
-     cd pcl-pcl-1.7.2 && mkdir build && cd build
+rename it to pcl
+
+     mv pcl-pcl-1.8.1 pcl
+
 
 To prepare the software development on Ubuntu we need setup some prerequisite tools:
 
