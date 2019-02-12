@@ -34,6 +34,17 @@ Point Cloud Library is obtained by:
      git clone https://github.com/PointCloudLibrary/pcl.git pcl-trunk 
      ln -s pcl-trunk pcl
 
+However, using git always get the latest version, you may download the 1.8.1 from the following link:
+https://github.com/PointCloudLibrary/pcl/releases, please download the source(zip or tar.gz) if you want to build by yourself.
+
+     tar -xzf pcl-pcl-1.8.1.tar.gz
+
+or
+
+     unzip pcl-pcl-1.8.1.zip
+
+     cd pcl-pcl-1.7.2 && mkdir build && cd build
+
 To prepare the software development on Ubuntu we need setup some prerequisite tools:
 
      sudo apt-get update
