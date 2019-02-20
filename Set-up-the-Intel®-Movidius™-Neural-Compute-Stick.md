@@ -4,7 +4,7 @@ https://software.intel.com/en-us/movidius-ncs-get-started
 * Ubuntu* 16.04 operating system
 * Intel® Movidius™ Neural Compute Stick
 
-**Install the SDK
+# Install the SDK
 
      mkdir -p ~/workspace 
      cd ~/workspace
@@ -12,57 +12,59 @@ https://software.intel.com/en-us/movidius-ncs-get-started
      cd ncsdk
      make install
 
--- Generating done
--- Build files have been written to: /opt/movidius/ssd-caffe/build
-make[1]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[2]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-[  1%] Built target proto
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-[  2%] Linking CXX shared library ../../lib/libcaffe.so
-/usr/bin/ld: cannot find -lQt5::Core
-/usr/bin/ld: cannot find -lQt5::Gui
-/usr/bin/ld: cannot find -lQt5::Widgets
-/usr/bin/ld: cannot find -lQt5::Test
-/usr/bin/ld: cannot find -lQt5::Concurrent
-/usr/bin/ld: cannot find -lQt5::OpenGL
-collect2: error: ld returned 1 exit status
-src/caffe/CMakeFiles/caffe.dir/build.make:1831: recipe for target 'lib/libcaffe.so.1.0.0-rc3' failed
-make[3]: *** [lib/libcaffe.so.1.0.0-rc3] Error 1
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-CMakeFiles/Makefile2:277: recipe for target 'src/caffe/CMakeFiles/caffe.dir/all' failed
-make[2]: *** [src/caffe/CMakeFiles/caffe.dir/all] Error 2
-make[2]: Leaving directory '/opt/movidius/ssd-caffe/build'
-Makefile:129: recipe for target 'all' failed
-make[1]: *** [all] Error 2
-make[1]: Leaving directory '/opt/movidius/ssd-caffe/build'
-Installing caffe...
-make[1]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[2]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-[  1%] Built target proto
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-make[3]: Entering directory '/opt/movidius/ssd-caffe/build'
-[  2%] Linking CXX shared library ../../lib/libcaffe.so
-/usr/bin/ld: cannot find -lQt5::Core
-/usr/bin/ld: cannot find -lQt5::Gui
-/usr/bin/ld: cannot find -lQt5::Widgets
-/usr/bin/ld: cannot find -lQt5::Test
-/usr/bin/ld: cannot find -lQt5::Concurrent
-/usr/bin/ld: cannot find -lQt5::OpenGL
-collect2: error: ld returned 1 exit status
-src/caffe/CMakeFiles/caffe.dir/build.make:1831: recipe for target 'lib/libcaffe.so.1.0.0-rc3' failed
-make[3]: *** [lib/libcaffe.so.1.0.0-rc3] Error 1
-make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'
-CMakeFiles/Makefile2:277: recipe for target 'src/caffe/CMakeFiles/caffe.dir/all' failed
-make[2]: *** [src/caffe/CMakeFiles/caffe.dir/all] Error 2
-make[2]: Leaving directory '/opt/movidius/ssd-caffe/build'
-Makefile:129: recipe for target 'all' failed
-make[1]: *** [all] Error 2
-make[1]: Leaving directory '/opt/movidius/ssd-caffe/build'
-Installation failed. Error on line 499
+However, I got the errors:
+
+_-- Generating done_
+_-- Build files have been written to: /opt/movidius/ssd-caffe/build_
+_make[1]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[2]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_[  1%] Built target proto_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_[  2%] Linking CXX shared library ../../lib/libcaffe.so_
+_/usr/bin/ld: cannot find -lQt5::Core_
+_/usr/bin/ld: cannot find -lQt5::Gui_
+_/usr/bin/ld: cannot find -lQt5::Widgets_
+_/usr/bin/ld: cannot find -lQt5::Test_
+_/usr/bin/ld: cannot find -lQt5::Concurrent_
+_/usr/bin/ld: cannot find -lQt5::OpenGL_
+_collect2: error: ld returned 1 exit status_
+_src/caffe/CMakeFiles/caffe.dir/build.make:1831: recipe for target 'lib/libcaffe.so.1.0.0-rc3' failed_
+_make[3]: *** [lib/libcaffe.so.1.0.0-rc3] Error 1_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_CMakeFiles/Makefile2:277: recipe for target 'src/caffe/CMakeFiles/caffe.dir/all' failed_
+_make[2]: *** [src/caffe/CMakeFiles/caffe.dir/all] Error 2_
+_make[2]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_Makefile:129: recipe for target 'all' failed_
+_make[1]: *** [all] Error 2_
+_make[1]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_Installing caffe..._
+_make[1]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[2]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_[  1%] Built target proto_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
+_[  2%] Linking CXX shared library ../../lib/libcaffe.so_
+_/usr/bin/ld: cannot find -lQt5::Core_
+_/usr/bin/ld: cannot find -lQt5::Gui_
+_/usr/bin/ld: cannot find -lQt5::Widgets_
+_/usr/bin/ld: cannot find -lQt5::Test_
+_/usr/bin/ld: cannot find -lQt5::Concurrent_
+_/usr/bin/ld: cannot find -lQt5::OpenGL_
+_collect2: error: ld returned 1 exit status_
+_src/caffe/CMakeFiles/caffe.dir/build.make:1831: recipe for target 'lib/libcaffe.so.1.0.0-rc3' failed_
+_make[3]: *** [lib/libcaffe.so.1.0.0-rc3] Error 1_
+_make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_CMakeFiles/Makefile2:277: recipe for target 'src/caffe/CMakeFiles/caffe.dir/all' failed_
+_make[2]: *** [src/caffe/CMakeFiles/caffe.dir/all] Error 2_
+_make[2]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_Makefile:129: recipe for target 'all' failed_
+_make[1]: *** [all] Error 2_
+_make[1]: Leaving directory '/opt/movidius/ssd-caffe/build'_
+_Installation failed. Error on line 499_
