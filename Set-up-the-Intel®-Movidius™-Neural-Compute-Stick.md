@@ -14,9 +14,9 @@ https://software.intel.com/en-us/movidius-ncs-get-started
 
 However, I got the errors:
 
-_-- Generating done_
-_-- Build files have been written to: /opt/movidius/ssd-caffe/build_
-_make[1]: Entering directory '/opt/movidius/ssd-caffe/build'_
+     _-- Generating done_
+     _-- Build files have been written to: /opt/movidius/ssd-caffe/build_
+     _make[1]: Entering directory '/opt/movidius/ssd-caffe/build'_
 _make[2]: Entering directory '/opt/movidius/ssd-caffe/build'_
 _make[3]: Entering directory '/opt/movidius/ssd-caffe/build'_
 _make[3]: Leaving directory '/opt/movidius/ssd-caffe/build'_
