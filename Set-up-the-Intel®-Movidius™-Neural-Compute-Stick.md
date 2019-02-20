@@ -89,3 +89,23 @@ and
      #eval git checkout $GIT_QUIET $CAFFE_BRANCH $STDOUT_QUIET
      #eval git branch -D fathom_branch &>/dev/null || true
      #eval git pull $STDOUT_QUIET
+
+Try 
+
+    make install
+
+    source ~/.bashrc
+    echo $PYTHONPATH
+
+the following line will show:
+   
+    :opt/movidius/caffe/python
+
+
+# Test the Installation
+
+    cd ~/workspace/ncsdk
+    make help
+    make examples
+
+This will take several minutes.
