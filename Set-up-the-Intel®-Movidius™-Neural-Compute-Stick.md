@@ -1,7 +1,8 @@
 Following the instructions for set up the stick:
 https://software.intel.com/en-us/movidius-ncs-get-started
 
-* Ubuntu* 16.04 operating system
+* Ubuntu* 16.04 operating system (64-bit)
+* Intel Computer Stick(STK1A32SC)
 * Intel® Movidius™ Neural Compute Stick
 
 # Install the SDK
@@ -69,5 +70,22 @@ However, I got the errors:
      make[1]: Leaving directory '/opt/movidius/ssd-caffe/build
      Installation failed. Error on line 499
 
+Because the command for "make install" which will download the files from github, the new download files will over-write the older files every time. I have to find the download code in the "install.sh" file and  command it, and add these line into CMakeLists.txt, then will fix the errors:
 
+    find_package(Qt5Gui)
+    find_package(Qt5Core)
+    find_package(Qt5Widgets)
+    find_package(Qt5Test)
+    find_package(Qt5Concurrent)
+    find_package(Qt5OpenGL)
 
+in "/opt/movidius/NCSDK/install.ncsdk.sh" command the following codes which download the caffe from github
+
+     #download_caffe
+
+and
+
+     #eval git reset --hard HEAD $STDOUT_QUIET
+     #eval git checkout $GIT_QUIET $CAFFE_BRANCH $STDOUT_QUIET
+     #eval git branch -D fathom_branch &>/dev/null || true
+     #eval git pull $STDOUT_QUIET
