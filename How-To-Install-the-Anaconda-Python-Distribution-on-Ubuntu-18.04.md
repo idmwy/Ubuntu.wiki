@@ -200,8 +200,45 @@ When prompted to do so, type _y_ to proceed with the update.
 
 Once the update of _conda_ is complete, you can update the Anaconda distribution:
 
-   (my_env) yuan@ewok07:~$ conda update -n base -c defaults anaconda
+     (my_env) yuan@ewok07:~$ conda update -n base -c defaults anaconda
 
 Again when prompted to do so, type _y_ to proceed.
 
 This will ensure that you are using the latest releases of _conda_ and Anaconda.
+
+
+### Uninstalling Anaconda
+
+If you are no longer using Anaconda and find that you need to uninstall it, you should start with the _anaconda-clean_ module, which will remove configuration files for when you uninstall Anaconda.
+
+     $ conda install anaconda-clean
+
+Type _y_ when prompted to do so.
+
+Once it is installed, you can run the following command. You will be prompted to answer y before deleting each one. If you would prefer not to be prompted, add _--yes_ to the end of your command:
+
+     $ anaconda-clean
+
+This will also create a backup folder called _.anaconda_backup_ in your home directory:
+
+    Output
+    $ Backup directory: /home/sammy/.anaconda_backup/2018-05-23T213826
+
+You can now remove your entire Anaconda directory by entering the following command:
+
+    $ rm -rf ~/anaconda3
+
+Finally, you can remove the PATH line from your _.bashrc_ file that Anaconda added. To do so, first open a text editor such as nano:
+
+    $ nano ~/.bashrc
+
+Then scroll down to the end of the file (if this is a recent install) or type _CTRL + W_ to search for Anaconda. Delete or comment out the _export PATH_ line:
+            /home/yuan/.bashrc
+
+    ...
+    # added by Anaconda3 installer
+    export PATH="/home/yuan/anaconda3/bin:$PATH"
+
+When you’re done editing the file, type _CTRL + X_ to exit and y to save changes.
+
+Anaconda is now removed from your server.
