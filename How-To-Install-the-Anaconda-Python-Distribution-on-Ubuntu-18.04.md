@@ -5,3 +5,9 @@ This tutorial will guide you through installing the Python 3 version of Anaconda
 Before you begin with this guide, you should have a non-root user with sudo privileges set up on your server. 
 
 ### Installing Anaconda
+
+The best way to install Anaconda is to download the latest Anaconda installer bash script, verify it, and then run it.
+
+Find the latest version of Anaconda for Python 3 at the [ Anaconda Downloads page](https://www.anaconda.com/distribution/). At the time of writing, the latest version is 2019.03, but you should use a later stable version if it is available.
+
+Next, change to the /tmp directory on your server. This is a good directory to download ephemeral items, like the Anaconda bash script, which we won’t need after running it.
