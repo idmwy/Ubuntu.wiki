@@ -84,3 +84,34 @@ Type _yes_ so that you can use the _conda_ command. You’ll receive the followi
 You can now activate the installation by sourcing the _~/.bashrc_ file:
 
     $ source ~/.bashrc
+
+Once you have done that, you can verify your install by making use of the _conda_ command, for example with list:
+
+    $ conda list
+
+You’ll receive output of all the packages you have available through the Anaconda installation:
+
+    Output
+    # packages in environment at /home/sammy/anaconda3:
+    #
+    # Name                    Version                   Build  Channel
+    _ipyw_jlab_nb_ext_conf    0.1.0                    py37_0  
+    alabaster                 0.7.12                   py37_0  
+    anaconda                  2019.03                  py37_0  
+    ...
+
+Now that Anaconda is installed, we can go on to setting up Anaconda environments.
+  
+### Setting Up Anaconda Environments
+
+Anaconda virtual environments allow you to keep projects organized by Python versions and packages needed. For each Anaconda environment you set up, you can specify which version of Python to use and can keep all of your related programming files together within that directory.
+
+First, we can check to see which versions of Python are available for us to use:
+
+    $ conda search "^python$"
+
+You’ll receive output with the different versions of Python that you can target, including both Python 3 and Python 2 versions. Since we are using the Anaconda with Python 3 in this tutorial, you will have access only to the Python 3 versions of packages.
+
+Let’s create an environment using the most recent version of Python 3. We can achieve this by assigning version 3 to the _python_ argument. We’ll call the environment _my_env_, but you’ll likely want to use a more descriptive name for your environment especially if you are using environments to access more than one version of Python.
+
+    $ conda create --name my_env python=3
