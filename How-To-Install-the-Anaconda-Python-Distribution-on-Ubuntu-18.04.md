@@ -32,3 +32,55 @@ You should check the output against the hashes available at the Anaconda with Py
 Now we can run the script:
 
     $ bash Anaconda3-2019.03-Linux-x86_64.sh
+
+You’ll receive the following output:
+
+    Output
+
+    Welcome to Anaconda3 2019.03
+
+    In order to continue the installation process, please review the license
+    agreement.
+    Please, press ENTER to continue
+    >>> 
+
+Press _ENTER_ to continue and then press _ENTER_ to read through the license. Once you’re done reading the license, you’ll be prompted to approve the license terms:
+
+    Output
+    Do you approve the license terms? [yes|no]
+
+As long as you agree, type _yes_.
+
+At this point, you’ll be prompted to choose the location of the installation. You can press _ENTER_ to accept the default location, or specify a different location to modify it.
+
+    Output
+    Anaconda3 will now be installed into this location:
+    /home/yuan/anaconda3
+
+      - Press ENTER to confirm the location
+      - Press CTRL-C to abort the installation
+      - Or specify a different location below
+
+    [/home/yuan/anaconda3] >>> 
+
+The installation process will continue. Note that it may take some time. 
+
+Once installation is complete, you’ll receive the following output:
+
+    Output
+    ...
+    installation finished.
+    Do you wish the installer to prepend the Anaconda3 install location
+    to PATH in your /home/yuan/.bashrc ? [yes|no]
+    [no] >>> 
+
+Type _yes_ so that you can use the _conda_ command. You’ll receive the following output next:
+
+    Output
+    Appending source /home/yuan/anaconda3/bin/activate to /home/yuan/.bashrc
+    A backup will be made to: /home/yuan/.bashrc-anaconda3.bak
+    ...
+
+You can now activate the installation by sourcing the _~/.bashrc_ file:
+
+    $ source ~/.bashrc
