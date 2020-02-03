@@ -131,4 +131,28 @@ With your environment activated, your command prompt prefix will change:
 Within the environment, you can verify that you’re using the version of Python that you had intended to use:
   
     (my_env) yuan@ewok07:~$  python --version
+    Python 3.8.1
 
+When you’re ready to deactivate your Anaconda environment, you can do so by typing:
+
+    (my_env) yuan@ewok07:~$ conda deactivate
+
+Note that you can replace the word _source_ with . to achieve the same results.
+
+To target a more specific version of Python, you can pass a specific version to the _python_ argument, like 3.5, for example:
+
+    $ conda create -n my_env35 python=3.5
+
+You can update your version of Python along the same branch (as in updating Python 3.5.1 to Python 3.5.2) within a respective environment with the following command:
+
+     (my_env) yuan@ewok07:~$ conda update python
+
+If you would like to target a more specific version of Python, you can pass that to the python argument, as in _python=3.3.2_
+
+You can inspect all of the environments you have set up with this command:
+
+    $ conda info --envs
+    # conda environments:
+    #
+    base                     /home/yuan/anaconda3
+    my_env                *  /home/yuan/anaconda3/envs/my_env
