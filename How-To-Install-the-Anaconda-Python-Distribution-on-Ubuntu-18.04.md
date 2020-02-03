@@ -13,4 +13,4 @@ Find the latest version of Anaconda for Python 3 at the [ Anaconda Downloads pag
 Next, change to the _/tmp_ directory on your server. This is a good directory to download ephemeral items, like the Anaconda bash script, which we won’t need after running it.
 
 
-cd /tmp
+    cd /tmp
