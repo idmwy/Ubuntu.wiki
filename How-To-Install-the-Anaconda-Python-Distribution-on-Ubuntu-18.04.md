@@ -156,3 +156,52 @@ You can inspect all of the environments you have set up with this command:
     #
     base                     /home/yuan/anaconda3
     my_env                *  /home/yuan/anaconda3/envs/my_env
+    my_env35                 /home/yuan/anaconda3/envs/my_env35
+
+The asterisk indicates the current active environment.
+
+Each environment you create with conda create will come with several default packages:
+
+* openssl
+* pip
+* python
+* readline
+* setuptools
+* sqlite
+* tk
+* wheel
+* xz
+* zlib
+
+You can add additional packages, such as _numpy_ for example, with the following command:
+
+    $ conda install --name my_env numpy
+
+If you know you would like a _numpy_ environment upon creation, you can target it in your _conda_ create command:
+
+    $ conda create --name my_env python=3 numpy
+
+If you are no longer working on a specific project and have no further need for the associated environment, you can remove it. To do so, type the following:
+
+    $ conda remove --name my_env35 --all
+
+Now, when you type the _conda info --envs_ command, the environment that you removed will no longer be listed. 
+
+### Updating Anaconda
+
+You should regularly ensure that Anaconda is up-to-date so that you are working with all the latest package releases.
+
+To do this, you should first update the _conda_ utility:
+
+    $ conda update conda (this is not for my case)
+    (my_env) yuan@ewok07:~$ conda update -n base -c defaults conda
+
+When prompted to do so, type _y_ to proceed with the update.
+
+Once the update of _conda_ is complete, you can update the Anaconda distribution:
+
+   (my_env) yuan@ewok07:~$ conda update -n base -c defaults anaconda
+
+Again when prompted to do so, type _y_ to proceed.
+
+This will ensure that you are using the latest releases of _conda_ and Anaconda.
