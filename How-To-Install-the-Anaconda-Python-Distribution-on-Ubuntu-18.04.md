@@ -115,3 +115,20 @@ You’ll receive output with the different versions of Python that you can targe
 Let’s create an environment using the most recent version of Python 3. We can achieve this by assigning version 3 to the _python_ argument. We’ll call the environment _my_env_, but you’ll likely want to use a more descriptive name for your environment especially if you are using environments to access more than one version of Python.
 
     $ conda create --name my_env python=3
+
+We’ll receive output with information about what is downloaded and which packages will be installed, and then be prompted to proceed with _y_ or _n_. As long as you agree, type _y_.
+
+The _conda_ utility will now fetch the packages for the environment and let you know when it’s complete.
+
+You can activate your new environment by typing the following:
+
+    $ conda activate my_env
+
+With your environment activated, your command prompt prefix will change:
+
+    (my_env) yuan@ewok07:~$
+
+Within the environment, you can verify that you’re using the version of Python that you had intended to use:
+  
+    (my_env) yuan@ewok07:~$  python --version
+
