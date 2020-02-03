@@ -10,4 +10,4 @@ The best way to install Anaconda is to download the latest Anaconda installer ba
 
 Find the latest version of Anaconda for Python 3 at the [ Anaconda Downloads page](https://www.anaconda.com/distribution/). At the time of writing, the latest version is 2019.03, but you should use a later stable version if it is available.
 
-Next, change to the_ _/tmp__ directory on your server. This is a good directory to download ephemeral items, like the Anaconda bash script, which we won’t need after running it.
+Next, change to the _/tmp_ directory on your server. This is a good directory to download ephemeral items, like the Anaconda bash script, which we won’t need after running it.
