@@ -14,3 +14,5 @@ Next, change to the _/tmp_ directory on your server. This is a good directory to
 
 
     $ cd /tmp
+
+Use _curl_ to download the link that you copied from the Anaconda website:
